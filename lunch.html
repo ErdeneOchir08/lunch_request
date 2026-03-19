@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lunch Info Card</title>
+    <link rel="stylesheet" href="lunch.css">
+</head>
+
+<body>
+    <div class="lunch-card">
+        <div class="card-top">
+            <div class="top-row">
+                <div>
+                    <p class="eyebrow">Today Lunch</p>
+                    <h3 class="card-title">사내 식당 신청</h3>
+                </div>
+                <div id="statusBadge" class="status-badge">상태 확인중</div>
+            </div>
+
+            <div class="time-box">
+                <div class="time-row">
+                    <div>
+                        <p class="label">신청 가능 시간</p>
+                        <p class="time-value">08:00 ~ 08:50</p>
+                    </div>
+                    <div class="deadline-box">
+                        <p class="deadline-label">마감</p>
+                        <p class="deadline-time">08:50</p>
+                    </div>
+                </div>
+                <!-- <p class="helper-text">오전 8시부터 8시 50분까지 신청 가능합니다.</p> -->
+                <p id="countdownText" class="countdown"></p>
+            </div>
+        </div>
+
+        <div class="card-bottom">
+            <div class="menu-head">
+                <h4 class="menu-title">오늘의 메뉴</h4>
+                <span id="todayDate" class="date-chip"></span>
+            </div>
+
+            <ul id="menuList" class="menu-list"></ul>
+
+            <button class="move-btn" onclick="goToLunchPage()">점심 신청 페이지 이동</button>
+        </div>
+    </div>
+
+    <script src="lunch.js"></script>
+</body>
+
+</html>
